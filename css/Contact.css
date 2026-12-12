@@ -1,0 +1,264 @@
+:root
+{
+    --primary-color: #0a0d14;
+    --primary-color-light:#20242f;
+    --secondary-color: #f49e09;
+    --extra-light: rgba(255, 255, 255, 0.5);
+    --white: #ffffff;
+    --max-width: 1200px;
+    --header-font: "Lisu Bosa", serif;
+}
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html, body
+{
+    scroll-behavior: smooth;
+}
+
+body
+{
+    font-family: "Poppins", sans-serif;
+    color: var(--white);
+    background-color: var(--primary-color);
+}
+
+a
+{
+    text-decoration: none;
+    color: var(--white);
+}
+a:hover
+{
+    color: var(--secondary-color);
+}
+nav
+{
+    background-color: rgba(0, 0, 0, 0.5);
+    border-bottom: 1px solid var(--extra-light);
+}
+.nav_bar
+{
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+.nav_logo a
+{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.nav_links
+{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.link a
+{
+    font-family: var(--header-font);
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.link a:hover
+{
+    color: var(--secondary-color);
+}
+
+body
+{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- Contact ---------- */
+.contact
+{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(to top, rgba(255, 255, 255, 0.05), transparent);
+}
+.contact_container
+{
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+.contact_title
+{
+    margin-bottom: 0.75rem;
+    font-size: 2.5rem;
+    font-weight: 800;
+    font-family: var(--header-font);
+}
+.contact_subtitle
+{
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+    color: var(--extra-light);
+}
+.contact_cards
+{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+.contact_card
+{
+    width: 240px;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1.5rem;
+    border: 1px solid var(--extra-light);
+    border-radius: 50%;
+    transition: 0.3s;
+}
+.contact_card span
+{
+    font-size: 2.25rem;
+}
+.contact_card h4
+{
+    font-family: var(--header-font);
+    font-size: 1.25rem;
+}
+.contact_card p
+{
+    font-size: 0.9rem;
+    color: var(--extra-light);
+}
+.contact_card:hover
+{
+    color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    transform: translateY(-4px);
+}
+
+/* ---------- Footer ---------- */
+.footer_container
+{
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 3rem 2rem 1.5rem;
+    text-align: center;
+}
+.footer_container h4
+{
+    margin-bottom: 1.5rem;
+}
+.footer_container h4 a
+{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.footer_socials
+{
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+}
+.footer_socials a
+{
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+.footer_socials a:hover
+{
+    color: var(--secondary-color);
+}
+.footer_container p
+{
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    color: var(--extra-light);
+}
+.footer_nav
+{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem 3rem;
+}
+.footer_link a
+{
+    transition: 0.3s;
+}
+.footer_link a:hover
+{
+    color: var(--secondary-color);
+}
+.footer_bar
+{
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.8rem;
+    border-top: 1px solid var(--extra-light);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px)
+{
+    .nav_bar
+    {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+    .nav_links
+    {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem 1.5rem;
+    }
+    .link a
+    {
+        font-size: 1rem;
+    }
+    .contact_container
+    {
+        padding: 3rem 1rem;
+    }
+    .contact_title
+    {
+        font-size: 2rem;
+    }
+    .contact_cards
+    {
+        gap: 1.5rem;
+    }
+    .contact_card
+    {
+        width: 200px;
+    }
+    .footer_nav
+    {
+        gap: 0.75rem 1.5rem;
+    }
+    .footer_socials
+    {
+        gap: 1.5rem;
+    }
+}
